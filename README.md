@@ -1,3 +1,6 @@
+> **Laboratório.** Cópia de [eclipse-ee4j/cargotracker](https://github.com/eclipse-ee4j/cargotracker) no commit `f3beacf78d`, usada como alvo do agente de review de PR.
+> Geração: legado-jsf (Java EE 7, JSF + PrimeFaces 8, EJB, JPA, JMS, Payara 4). A licença original foi mantida.
+
 # Eclipse Cargo Tracker - Applied Domain-Driven Design Blueprints for Jakarta EE
 
 ## Overview
